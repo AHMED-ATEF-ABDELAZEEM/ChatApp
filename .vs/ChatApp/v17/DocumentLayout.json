@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Migrations\\20250921163815_InitialDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ChatApp\\Migrations\\20250921163815_InitialDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|d:\\programming\\back end\\learnapi\\projects\\chatapp\\chatapp\\persistence\\modelconfiguration\\applicationuserconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|solutionrelative:chatapp\\persistence\\modelconfiguration\\applicationuserconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|d:\\programming\\back end\\learnapi\\projects\\chatapp\\chatapp\\models\\chatmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|solutionrelative:chatapp\\models\\chatmember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Migrations\\20250921163426_InitialDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ChatApp\\Migrations\\20250921163426_InitialDatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|d:\\programming\\back end\\learnapi\\projects\\chatapp\\chatapp\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|solutionrelative:chatapp\\models\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|d:\\programming\\back end\\learnapi\\projects\\chatapp\\chatapp\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|solutionrelative:chatapp\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|d:\\programming\\back end\\learnapi\\projects\\chatapp\\chatapp\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|solutionrelative:chatapp\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|d:\\programming\\back end\\learnapi\\projects\\chatapp\\chatapp\\enums\\chatmemberrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|solutionrelative:chatapp\\enums\\chatmemberrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|d:\\programming\\back end\\learnapi\\projects\\chatapp\\chatapp\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|solutionrelative:chatapp\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|d:\\programming\\back end\\learnapi\\projects\\chatapp\\chatapp\\seedingdata\\appdbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2CF9E1EC-1895-4E0A-B211-2F58DAF55D44}|ChatApp\\ChatApp.csproj|solutionrelative:chatapp\\seedingdata\\appdbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250921163815_InitialDatabase.cs",
+              "DocumentMoniker": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Migrations\\20250921163815_InitialDatabase.cs",
+              "RelativeDocumentMoniker": "ChatApp\\Migrations\\20250921163815_InitialDatabase.cs",
+              "ToolTip": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Migrations\\20250921163815_InitialDatabase.cs",
+              "RelativeToolTip": "ChatApp\\Migrations\\20250921163815_InitialDatabase.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:38:16.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20250921163426_InitialDatabase.cs",
+              "DocumentMoniker": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Migrations\\20250921163426_InitialDatabase.cs",
+              "RelativeDocumentMoniker": "ChatApp\\Migrations\\20250921163426_InitialDatabase.cs",
+              "ToolTip": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Migrations\\20250921163426_InitialDatabase.cs",
+              "RelativeToolTip": "ChatApp\\Migrations\\20250921163426_InitialDatabase.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAQwAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:34:26.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ChatMember.cs",
+              "DocumentMoniker": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Models\\ChatMember.cs",
+              "RelativeDocumentMoniker": "ChatApp\\Models\\ChatMember.cs",
+              "ToolTip": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Models\\ChatMember.cs",
+              "RelativeToolTip": "ChatApp\\Models\\ChatMember.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:28:42.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Message.cs",
+              "DocumentMoniker": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Models\\Message.cs",
+              "RelativeDocumentMoniker": "ChatApp\\Models\\Message.cs",
+              "ToolTip": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Models\\Message.cs",
+              "RelativeToolTip": "ChatApp\\Models\\Message.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:27:00.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationUserConfiguration.cs",
+              "DocumentMoniker": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Persistence\\ModelConfiguration\\ApplicationUserConfiguration.cs",
+              "RelativeDocumentMoniker": "ChatApp\\Persistence\\ModelConfiguration\\ApplicationUserConfiguration.cs",
+              "ToolTip": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Persistence\\ModelConfiguration\\ApplicationUserConfiguration.cs",
+              "RelativeToolTip": "ChatApp\\Persistence\\ModelConfiguration\\ApplicationUserConfiguration.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAIwCIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:20:17.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ChatApp\\Persistence\\AppDbContext.cs",
+              "ToolTip": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "ChatApp\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:19:37.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "ChatApp\\Controllers\\AccountsController.cs",
+              "ToolTip": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "ChatApp\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:18:17.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ChatMemberRole.cs",
+              "DocumentMoniker": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Enums\\ChatMemberRole.cs",
+              "RelativeDocumentMoniker": "ChatApp\\Enums\\ChatMemberRole.cs",
+              "ToolTip": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Enums\\ChatMemberRole.cs",
+              "RelativeToolTip": "ChatApp\\Enums\\ChatMemberRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:17:34.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "ChatApp\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "ChatApp\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:58:56.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbSeeder.cs",
+              "DocumentMoniker": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\SeedingData\\AppDbSeeder.cs",
+              "RelativeDocumentMoniker": "ChatApp\\SeedingData\\AppDbSeeder.cs",
+              "ToolTip": "D:\\Programming\\Back End\\LearnAPI\\Projects\\ChatApp\\ChatApp\\SeedingData\\AppDbSeeder.cs",
+              "RelativeToolTip": "ChatApp\\SeedingData\\AppDbSeeder.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:58:28.622Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
